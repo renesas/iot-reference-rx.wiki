@@ -1,3 +1,6 @@
+# はじめに
+本項では、AWS IoT Coreのコンソールからデバイスを新規登録する方法を示します。  
+
 # AWSアカウントを取得する
 * [AWSアカウントを取得する](https://aws.amazon.com/jp/?nc2=h_lg) -> 画面右上の「無料サインアップ」ボタンから。
 	* AWS利用検討時には、AWS無料利用枠が使用可能です。
@@ -79,3 +82,12 @@
 * エンドポイントをテキストエディタ等にメモ(後で使用します)
 ![15_AWS_エンドポイント](https://user-images.githubusercontent.com/121073232/217968606-66c84635-32ab-4714-9914-9102c0a98f35.png)
 
+# 以降のステップ
+本項目でエディタ等にメモした情報は、以降のステップで使用します。  
+プロジェクトへの情報登録などの手順は、以下のページ、もしくはご使用のサンプルプログラムのドキュメントをご参照ください。
+1. [デバイスをAWS-IoTに登録する（本項）](https://github.com/renesas/iot-reference-rx/wiki/デバイスをAWS-IoTに登録する)
+1. [FreeRTOSプロジェクトの入手](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート)  
+ [FreeRTOSプロジェクトをインポートする(zip)](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート#freertosプロジェクトのインポート)  
+ [FreeRTOSプロジェクトをe2studioで新規作成する](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート#freertosプロジェクトの新規作成) 
+1. [FreeRTOSプロジェクトでAWS IoT Coreへの接続に必要な設定を行う](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトでAWS-IoT-Coreへの接続に必要な設定) 
+1. [Amazon FreeRTOSを実行し、RXデバイスをAWS IoTに接続する](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプログラムを実行し、AWS-IoTに接続する)
