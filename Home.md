@@ -1,8 +1,6 @@
 # Welcome to the AWS IoT Reference for Renesas RX MCUs
 English(in preparation)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)
 
-**本Wikiは現在準備中です。一部リンク切れのページを含みます。**
-
 # はじめに
 Renesas RXファミリでは、AWS Partner Device認定を取得した評価ボードおよびFreeRTOSプロジェクトをご用意しています。  
 RXファミリ向けにポーティングしたFreeRTOSプロジェクトを活用いただくことで、スムーズなIoT機器開発を実現できます。  
@@ -34,11 +32,11 @@ flowchart TD
 classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
     A[What will you learn?]
     A -->|How to<br/>Connect AWS| F[In what way?]
-    A -->|How to<br/>visualize data| G(Check This Page):::blue
+    A -->|How to<br/>visualize data| G(Check Here):::blue
     A -->|How to<br/>OTA| H[In what way?]
-    H -->|Understand<br/>how it works|I(Check This Page):::blue
+    H -->|Understand<br/>how it works|I(Check Here):::blue
     H -->|Try it easily|J[Using QE for OTA]:::blue
-    H -->|Need to learn OTA<br/>for 2nd devices|I(Check This Page):::blue
+    H -->|Need to learn OTA<br/>for 2nd devices|I(Check Here):::blue
     F -->|Leaening<br/>Manual Setting| B(Using the GettingStartGude):::blue
     F -->|Auto Setting<br/>Using QE for OTA| J[Using QE for OTA]:::blue
     F -->|Using<br/>AWS Trial Account| E[Using This APN]:::blue
