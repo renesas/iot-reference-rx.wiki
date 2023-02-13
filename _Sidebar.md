@@ -8,7 +8,7 @@
 1. [[FreeRTOSプロジェクトの新規作成・インポート]]
 1. [[FreeRTOSプロジェクトでAWS-IoT-Coreへの接続に必要な設定]]
 1. [[FreeRTOSプログラムを実行し、AWS-IoTに接続する]]
-# ソリューション一覧(OTA・センサデータ可視化)
+# ソリューション一覧
 1. [[RX-Cloud-Solution]]
 # Amazon FreeRTOS 関連外部リンク集
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
