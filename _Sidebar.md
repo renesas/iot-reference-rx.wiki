@@ -10,7 +10,7 @@
 1. [[FreeRTOSプログラムを実行し、AWS-IoTに接続する]]
 # ソリューション一覧
 1. [[RX-Cloud-Solution]]
-# Amazon FreeRTOS 関連外部リンク集
+# FreeRTOS 関連外部リンク集
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
 1. [Amazon FreeRTOS の使用開始](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
 1. [Amazon FreeRTOS ドキュメント](https://docs.aws.amazon.com/freertos/)
