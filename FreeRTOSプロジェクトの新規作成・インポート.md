@@ -13,8 +13,7 @@ FreeRTOSプロジェクトは、e² studioのプロジェクト新規作成機�
 	* サンプルプログラム・APNのzipファイルを解凍してインポート
 
 # FreeRTOSプロジェクトの新規作成
-e² studioでFreeRTOSプロジェクトを新規作成する方法は、以下いずれかをご確認ください。
-* [アプリケーションノート：RX ファミリ Renesas FreeRTOS](https://www.renesas.com/search?keywords=R01AN4307)
+e² studioでFreeRTOSプロジェクトを新規作成する方法は、以下動画をご確認ください。
 * [FreeRTOS IoTの入門編 - e2 studioでスマート・コンフィグレータを使用 - YouTube](https://www.youtube.com/watch?v=c2QE48GsvEY)  
 [![alt設定](http://img.youtube.com/vi/c2QE48GsvEY/0.jpg)](https://www.youtube.com/watch?v=c2QE48GsvEY)
 
