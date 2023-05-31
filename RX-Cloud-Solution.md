@@ -16,7 +16,7 @@ Getting Start Gudeやアプリケーションノート(APN)を使用し、すぐ
 ※別売りの[Wi-Fi Pmod拡張ボード](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/wi-fi-pmod-expansion-board-80211bgn-24g-wi-fi-pmod-expansion-board)が必要です
 # Data visualization in the cloud
 RXファミリでは、デバイスで収集したセンサデータをAWSクラウドサービスに送信しグラフとして可視化するAPNをご用意しています。  
-- [RX65N CloudKit(Wi-Fi)](https://www.renesas.com/jp/ja/document/apn/visualizing-and-controlling-sensor-information-using-amazon-web-services-rx65n-cloud-kit-and?r=1471546)
+- [RX65N CloudKit(Wi-Fi)](https://github.com/renesas/iot-reference-rx/wiki/RX65N-Cloud-Kitでセンサデータを可視化する)
 - [RX72N EnvisionKit(Wi-Fi)](https://www.renesas.com/jp/ja/document/apn/rx72n-group-using-quick-connect-iot-send-sensor-information-amazon-web-services-rx72n-envision-kit?r=1471546)
 ※別売り[Wi-Fi Pmod拡張ボード](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/wi-fi-pmod-expansion-board-80211bgn-24g-wi-fi-pmod-expansion-board)使用
 - [CK-RX65N(Cellular / Ethernet)](https://www.renesas.com/jp/ja/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546)
