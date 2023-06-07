@@ -13,6 +13,13 @@ You can start developing IoT devices smoothly by using FreeRTOS projects ported 
 * The latest Application Note(APN), seminar and related information : [Renesas Official Web](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions)  
 * Blogs & News for RX cloud solutions : [Click Here](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions#news_blog_posts)
 
+# Contents
+1. [Getting Started with IoT Device Developments with the RX Family](#getting-started-with-iot-device-developments-with-the-rx-family)
+1. [Certified evaluation board by AWS](#certified-evaluation-board-by-aws)
+1. [Tutorial](#tutorial)
+1. [FreeRTOS Related External Links](#freertos-related-external-links)
+1. [Old Repository Info](#old-repository-info)
+
 # Certified evaluation board by AWS
 In the RX family, the devices in the table below have acquired AWS Partner Device certification.   
 note:The version of FreeRTOS supported is different for each device.  
@@ -36,3 +43,16 @@ Note: Requires [Wi-Fi Pmod expansion board](https://www.renesas.com/products/mic
  [Create a new FreeRTOS project](https://github.com/renesas/iot-reference-rx/wiki/Creating-and-importing-a-FreeRTOS-project#create-a-new-freertos-project) 
 1. [Configure the FreeRTOS project to connect to AWS IoT Core](https://github.com/renesas/iot-reference-rx/wiki/Configure-the-FreeRTOS-project-to-connect-to-AWS-IoT-Core) 
 1. [Execute Amazon FreeRTOS project and connect RX devices to AWS IoT](https://github.com/renesas/iot-reference-rx/wiki/Execute-Amazon-FreeRTOS-project-and-connect-RX-devices-to-AWS-IoT)
+
+
+# FreeRTOS Related External Links(aws.com)
+1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
+1. [Getting Started with FreeRTOS](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
+1. [Amazon FreeRTOS Documents](https://docs.aws.amazon.com/freertos/)
+	1. [Amazon FreeRTOS UserGuide](https://docs.aws.amazon.com/freertos/latest/userguide/index.html)
+	1. [Amazon FreeRTOS API Reference](https://docs.aws.amazon.com/freertos/latest/lib-ref/index.html)
+	1. [FreeRTOS kernel fundamentals](https://docs.aws.amazon.com/freertos/latest/userguide/dev-guide-freertos-kernel.html)
+
+# Old Repository Info
+For information older than FreeRTOS project v202107.00-rx-1.0.1 for RX, please refer to the following GitHub.  
+[Renesas amazon-freertos GitHub](https://github.com/renesas/amazon-freertos)
