@@ -27,24 +27,23 @@ RXファミリ向けにポーティングしたFreeRTOSプロジェクトを活�
 # RXファミリでIoT機器開発をはじめよう
 RXファミリでは、IoT機器開発に役立つ様々なソリューションをご用意しています。  
 以下図より、必要な情報へアクセスください。  
-※リンククリック時に「このコンテンツはブロックされています」と表示される場合、  
-　リンクを右クリック->「新しいタブで開く」からリンク先に飛ぶことができます。
+※リンククリック時に「このコンテンツはブロックされています」と表示されたり、上手くリンク先に飛べない場合、  
+リンクを右クリック->「新しいタブで開く」でリンクを開いてください。
 ```mermaid
 flowchart TD
 classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
     A[What will you learn?]
     A -->|How to<br/>Connect AWS| F[In what way?]
-    A -->|How to<br/>visualize data| G(Check Here):::blue
+    A -->|How to<br/>visualize data| G(Check This Page):::blue
     A -->|How to<br/>OTA| H[In what way?]
-    H -->|Understand<br/>how it works|I(Check Here):::blue
-    H -->|Try it easily|J[Using QE for OTA]:::blue
-    H -->|Need to learn OTA<br/>for 2nd devices|I(Check Here):::blue
-    F -->|Leaening<br/>Manual Setting| B(Using the GettingStartGude):::blue
-    F -->|Auto Setting<br/>Using QE for OTA| J[Using QE for OTA]:::blue
-    F -->|Using<br/>AWS Trial Account| E[Using This APN]:::blue
-    click B "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#getting-start-gude"
-    click G "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#data-visualization-in-the-cloud"
-    click I "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#remote-firmware-update-via-ota"
+    H -->|Understand<br/>how it works|I(Check This Page):::blue
+    H -->|Automate and ease <br/>OTA|J[Using QE for OTA]:::blue
+    H -->|Need to learn OTA<br/>for 2nd devices|I(Check This Page):::blue
+    F -->|Set up<br/>Manually| B(Using the GettingStartGude):::blue
+    F -->|How to use<br/>AWS Trial Account| E[Application Note]:::blue
+    click B "http://global-infra-jp-main.dgn.renesas.com/sandbox/tomino_aws_wiki_test/-/wikis/RX-Cloud-Solutions#getting-start-gude"
+    click G "http://global-infra-jp-main.dgn.renesas.com/sandbox/tomino_aws_wiki_test/-/wikis/RX-Cloud-Solutions#data-visualization-in-the-cloud"
+    click I "http://global-infra-jp-main.dgn.renesas.com/sandbox/tomino_aws_wiki_test/-/wikis/RX-Cloud-Solutions#remote-firmware-update-via-ota"
     click J "https://www.renesas.com/software-tool/qe-ota-development-assistance-cloud-technical-preview-edition"
     click E "https://www.renesas.com/jp/ja/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546"
 ```
