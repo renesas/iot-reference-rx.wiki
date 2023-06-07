@@ -1,5 +1,5 @@
 # Welcome to the AWS IoT Reference for Renesas RX MCUs
-English(in preparation)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)
+[English](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)
 
 # はじめに
 Renesas RXファミリでは、AWS Partner Device認定を取得した評価ボードおよびFreeRTOSプロジェクトをご用意しています。  
