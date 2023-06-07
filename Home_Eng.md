@@ -19,6 +19,29 @@ You can start developing IoT devices smoothly by using FreeRTOS projects ported 
 1. [Tutorial](#tutorial)
 1. [FreeRTOS Related External Links](#freertos-related-external-links)
 1. [Old Repository Info](#old-repository-info)
+# Getting Started with IoT Device Developments with the RX Family
+The RX Family provides a variety of solutions for IoT device development.  
+Please access the information you need from the diagram below.  
+note: When you click the link, you may see the message "This content is blocked".  
+          In that case, right-click the link and select "Open in a new tab"
+```mermaid
+flowchart TD
+classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
+    A[What will you learn?]
+    A -->|How to<br/>Connect AWS| F[In what way?]
+    A -->|How to<br/>visualize data| G(Check This Page):::blue
+    A -->|How to<br/>OTA| H[In what way?]
+    H -->|Understand<br/>how it works|I(Check This Page):::blue
+    H -->|Automate and ease <br/>OTA|J[Using QE for OTA]:::blue
+    H -->|Need to learn OTA<br/>for 2nd devices|I(Check This Page):::blue
+    F -->|Set up<br/>Manually| B(Using the GettingStartGude):::blue
+    F -->|How to use<br/>AWS Trial Account| E[Application Note]:::blue
+    click B "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#getting-start-gude"
+    click G "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#data-visualization-in-the-cloud"
+    click I "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#remote-firmware-update-via-ota"
+    click J "https://www.renesas.com/software-tool/qe-ota-development-assistance-cloud-technical-preview-edition"
+    click E "https://www.renesas.com/jp/ja/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546"
+```
 
 # Certified evaluation board by AWS
 In the RX family, the devices in the table below have acquired AWS Partner Device certification.   
