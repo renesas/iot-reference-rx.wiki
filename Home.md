@@ -41,9 +41,9 @@ classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
     H -->|Need to learn OTA<br/>for 2nd devices|I(Check This Page):::blue
     F -->|Set up<br/>Manually| B(Using the GettingStartGude):::blue
     F -->|How to use<br/>AWS Trial Account| E[Application Note]:::blue
-    click B "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#getting-start-gude"
-    click G "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#data-visualization-in-the-cloud"
-    click I "https://github.com/renesas/iot-reference-rx/wiki/RX-Cloud-Solution#remote-firmware-update-via-ota"
+    click B "https://github.com/renesas/iot-reference-rx/wiki/RXクラウドソリューション一覧#getting-start-gude"
+    click G "https://github.com/renesas/iot-reference-rx/wiki/RXクラウドソリューション一覧#data-visualization-in-the-cloud"
+    click I "https://github.com/renesas/iot-reference-rx/wiki/RXクラウドソリューション一覧#remote-firmware-update-via-ota"
     click J "https://www.renesas.com/software-tool/qe-ota-development-assistance-cloud-technical-preview-edition"
     click E "https://www.renesas.com/jp/ja/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546"
 ```
