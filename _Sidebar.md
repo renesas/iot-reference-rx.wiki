@@ -1,5 +1,7 @@
-# ホーム
-1. [[Home]]
+# Lists
+<details>
+<summary>日本語ページ一覧</summary>
+
 # コンテンツ
 1. [RXファミリでIoT機器開発をはじめよう](#rxファミリでiot機器開発をはじめよう)
 1. [AWSデバイス認定取得済み評価ボード](#awsデバイス認定取得済み評価ボード)
@@ -8,14 +10,14 @@
 1. [[FreeRTOSプロジェクトの新規作成・インポート]]
 1. [[FreeRTOSプロジェクトでAWS-IoT-Coreへの接続に必要な設定]]
 1. [[FreeRTOSプログラムを実行し、AWS-IoTに接続する]]
-# ソリューション一覧
+# ソリューション一覧(OTA・センサデータ可視化)
 1. [[RXクラウドソリューション一覧]]
-# FreeRTOS 関連外部リンク集
+# Amazon FreeRTOS 関連外部リンク集
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
 1. [Amazon FreeRTOS の使用開始](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
 1. [Amazon FreeRTOS ドキュメント](https://docs.aws.amazon.com/freertos/)
 	1. [Amazon FreeRTOS ユーザーガイド](https://docs.aws.amazon.com/freertos/latest/userguide/index.html)
-	1. [Amazon FreeRTOS API リファレンス](https://docs.aws.amazon.com/freertos/latest/lib-ref/index.html)
+	1. [Amazon FreeRTOS API リファレンス](https://docs.aws.amazon.com/freertos/latest/lib-ref/index.html)a
 	1. [FreeRTOS カーネルリファレンスマニュアル](https://docs.aws.amazon.com/freertos-kernel/latest/ref/welcome.html)
 	1. [FreeRTOS カーネル開発者ガイド](https://docs.aws.amazon.com/freertos-kernel/latest/dg/about.html)
 # リアルタイムOS解説動画
@@ -26,3 +28,30 @@
 1. [RTOSチュートリアル（5/7）：システムコール その2](https://www.youtube.com/watch?v=G9IiFfhLxG4&t=10s)
 1. [RTOSチュートリアル（6/7）：構造と性能](https://www.youtube.com/watch?v=Xo4kfilMs_g)
 1. [RTOSチュートリアル（7/7）：マルチコアとRTOS](https://www.youtube.com/watch?v=DBa25wjrVoo)
+
+</details>
+
+
+<details>
+<summary>English Pages List</summary>
+
+# Contents
+1. [Getting Started with IoT Device Developments with the RX Family](#getting-started-with-iot-device-developments-with-the-rx-family)
+1. [Certified evaluation board by AWS](#certified-evaluation-board-by-aws)
+# Tutorial
+1. [[Register device to AWS IoT]]
+1. [[Creating and importing a FreeRTOS project]]
+1. [[Configure the FreeRTOS project to connect to AWS IoT Core]]
+1. [[Execute Amazon FreeRTOS project and connect RX devices to AWS IoT]]
+# Solutions List
+1. [[RX Cloud Solutions]]
+# FreeRTOS Related External Links(aws.com)
+1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
+1. [Amazon FreeRTOS Getting Started](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
+1. [Amazon FreeRTOS Document](https://docs.aws.amazon.com/freertos/)
+	1. [Amazon FreeRTOS Users Guide](https://docs.aws.amazon.com/freertos/latest/userguide/index.html)
+	1. [Amazon FreeRTOS API Reference](https://docs.aws.amazon.com/freertos/latest/lib-ref/index.html)
+	1. [FreeRTOS Kernel Reference Manual](https://docs.aws.amazon.com/freertos-kernel/latest/ref/welcome.html)
+	1. [FreeRTOS Kernel Developer Guide](https://docs.aws.amazon.com/freertos-kernel/latest/dg/about.html)
+
+</details>
