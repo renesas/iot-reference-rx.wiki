@@ -17,7 +17,6 @@
 |13|Power Supply|Added|Power Supply from VBUS of the USB Serial Converter IC|It does NOT connect the VBUS power supply from USB/SCI to the MCU line|Connect the VBUS power line from the USB Serial Converter IC|
 
 # Details
-![CK-RX65N](https://github.com/renesas/iot-reference-rx/assets/121073232/903df90f-d3ba-441a-8808-87175d9efe32)
 ![CK-RX65N_ページ_02](https://github.com/renesas/iot-reference-rx/assets/121073232/903df90f-d3ba-441a-8808-87175d9efe32)
 ![CK-RX65N_ページ_03](https://github.com/renesas/iot-reference-rx/assets/121073232/e304c6a4-df5f-4a19-afb9-b9baf07e3f22)
 ![CK-RX65N_ページ_04](https://github.com/renesas/iot-reference-rx/assets/121073232/76a0b6ec-080a-409e-8415-80a8526b44df)
