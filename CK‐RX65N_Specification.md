@@ -8,7 +8,7 @@
 |4|IIC I/F|Changed|Sensor Connection to RX65N|Sensors connect to 1 channel of IIC All sensors are conneted to channel 0|Sensors connect to 3 channels of IIC<br>Channel 0: HS3001, ICM-42605, and ICP-20100<br>Channel 1: ZMOD4510, and ZMOD4410<br>Channel 12: OB1203|
 |5|IIC I/F|Added|IIC test pad (for waveform confirmation)|N/A|Supported|
 |6|USB Serial Converter IC|Changed|USB to Serial conversion|RL78/G1C|FTDI (Improved throughput due to dropouts)|
-|7|Sensor IC|Changed|Motion Tracking sensor|TDK 9-axis sensor |6-axis sensor (Dealing with EOL)|
+|7|Sensor IC|Changed|Motion Tracking sensor|TDK 9-axis sensor (EOL) |6-axis sensor|
 |8|Sensor IC|Changed|Barometric pressure sensor |ICP-10101|ICP-20100  w/o level shifter|
 |9|ADC|Added|Fix short on both motion and pressure sensor on AD0 pin.Connecting pin to GND gives the desired address. |N/A|Put a resister to DNF to allow users to fit to enable if needed.|
 |10|USB|Changed|USB connecor type for USB Serial Converter|USB micro B|USB C|
