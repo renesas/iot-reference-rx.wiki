@@ -3,7 +3,7 @@
 |#|Item|Change type|Content|V1 baseboard<br>[P/N:RTK5CK65N0S04000BE]<br>Cellular Cloud Kit<br>(RYZ014A Pmod)|V2 baseboard<br>[P/N:RTK5CK65N0S08001BE]<br>Wi-Fi Cloud Kit<br>(US159-DA16600EVZ Pmod)|
 |----|----|----|----|----|----|
 |1|PMOD I/F|Changed|IRQ of PMOD|Connect as IRQ|Connect as IRQ-DS (it can be used for Wake-up)
-|2|PMOD I/F|Changed|Change default setting on PMOD to full flow control.<br>1. UART with full flow control<br>2. IIC<br>3. SPI|Default: SPI/Control by either CTS or RTS for UART|Default: UART with full flow control|
+|2|PMOD I/F|Changed|Change default setting on PMOD to full flow control.<br>1. UART with full flow control.<br>2. IIC.<br>3. SPI.|Default: SPI/Control by either CTS or RTS for UART|Default: UART with full flow control|
 |3|PMOD I/F|Added|UART full flow control (CTS & RTS) on Pmods|Not supported <br>(either CTS or RTS)|Supported <br>(it can ed changed by a jumper)|
 |4|IIC I/F|Changed|Sensor Connection to RX65N|Sensors connect to 1 channel of IIC All sensors are conneted to channel 0|Sensors connect to 3 channels of IIC<br>Channel 0: HS3001, ICM-42605, and ICP-20100<br>Channel 1: ZMOD4510, and ZMOD4410<br>Channel 12: OB1203|
 |5|IIC I/F|Added|IIC test pad (for waveform confirmation)|N/A|Supported|
