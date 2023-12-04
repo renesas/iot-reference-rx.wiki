@@ -10,7 +10,7 @@
 |6|USB Serial Converter IC|Changed|USB to Serial conversion|RL78/G1C|FTDI (Improved throughput due to dropouts)|
 |7|Sensor IC|Changed|Motion Tracking sensor|TDK 9-axis sensor (EOL) |6-axis sensor|
 |8|Sensor IC|Changed|Barometric pressure sensor |ICP-10101|ICP-20100  w/o level shifter|
-|9|ADC|Added|Fix short on both motion and pressure sensor on AD0 pin.Connecting pin to GND gives the desired address. |N/A|Put a resister to DNF to allow users to fit to enable if needed.|
+|9|ADC|Added|Fix short on both motion and pressure sensor on AD0 pin.<br>Connecting pin to GND gives the desired address. |N/A|Put a resister to DNF to allow users to fit to enable if needed.|
 |10|USB|Changed|USB connecor type for USB Serial Converter|USB micro B|USB C|
 |11|Ether|Added|Added resistors and capacitors on Ethernet pins (TP_AP, TP_AN, TP_BP, TP_BN)|N/A|Four 9.9ohm resistors and two 100nF caps to Ethernet connection|
 |12|Ether|Changed|RX65N GPIO port# to connect the P0/LED0 pin(for Link Status) of EtherPHY|P54 port of RX65N|PA5 port of RX65N|
