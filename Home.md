@@ -2,33 +2,8 @@
 [English](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)
 
 # はじめに
-Renesas RXファミリでは、AWS Partner Device認定を取得した評価ボードおよびFreeRTOSプロジェクトをご用意しています。  
-RXファミリ向けにポーティングしたFreeRTOSプロジェクトを活用いただくことで、スムーズなIoT機器開発を実現できます。  
-本Wikiでは、AWSクラウドサービスやFreeRTOSに関連したRXファミリでのIoT機器開発に役立つ情報を掲載しています。
-* 本Wikiでは、RXファミリマイコンを使ったIoT機器開発について、以下の内容を紹介しています
-	* AWSデバイス認定取得済みFreeRTOSプロジェクトの使用方法
-	* AWSクラウドサービスを活用したセンサデータ可視化、OTA等のソリューション
-	* 各種技術情報
-
-# 最新情報
-* 最新のAPN・セミナ情報やAzureRTOS関連情報は、[＜Renesas公式ページ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions)をご参照ください  
-* ブログ＆ニュースは、[＜コチラ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions#%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%EF%BC%86%E3%83%96%E3%83%AD%E3%82%B0)からチェックください
-
-
-# 目次
-1. [RXファミリでIoT機器開発をはじめよう](#rxファミリでiot機器開発をはじめよう)
-1. [AWS FreeRTOS対応IoT機器開発向け評価キット](#aws-freertos対応iot機器開発向け評価キット)
-1. [チュートリアル](#チュートリアル)
-1. [トラブルシューティング](#トラブルシューティング)
-1. [FreeRTOS 関連外部リンク集](#freertos-関連外部リンク集)
-1. [リアルタイムOS解説動画](#リアルタイムos解説動画)
-1. [旧リポジトリ情報](#旧リポジトリ情報)
-
-# RXファミリでIoT機器開発をはじめよう
-RXファミリでは、IoT機器開発に役立つ様々なソリューションをご用意しています。  
-以下図より、必要な情報へアクセスください。  
-※リンククリック時に「このコンテンツはブロックされています」と表示されたり、上手くリンク先に飛べない場合、  
-リンクを右クリック->「新しいタブで開く」でリンクを開いてください。
+RXファミリでは、AWS Partner Device認定を取得した評価ボードおよびFreeRTOSプロジェクトでお客様のIoT機器開発をサポートしております。  
+AWSクラウド接続やセンサデータの可視化、OTAなど各ソリューションについては下図を参照ください。  
 ```mermaid
 flowchart TD
 classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
@@ -36,6 +11,7 @@ classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
     A -->|How to<br/>Connect AWS| F[In what way?]
     A -->|How to<br/>visualize data| G(Check This Page):::blue
     A -->|How to<br/>OTA| H[In what way?]
+    A -->|How to do<br/>provisioning for<br/>mass production| K(Application Note):::blue
     H -->|Understand<br/>how it works|I(Check This Page):::blue
     H -->|Automate and ease <br/>OTA|J[Using QE for OTA]:::blue
     H -->|Need to learn OTA<br/>for 2nd devices|I(Check This Page):::blue
@@ -46,7 +22,23 @@ classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
     click I "https://github.com/renesas/iot-reference-rx/wiki/RXクラウドソリューション一覧#remote-firmware-update-via-ota"
     click J "https://www.renesas.com/software-tool/qe-ota-development-assistance-cloud-technical-preview-edition"
     click E "https://www.renesas.com/jp/ja/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546"
+    click K "https://www.renesas.com/document/apn/rx-family-provisioning-procedure-iot-devices-rev100"
 ```
+※リンククリック時に「このコンテンツはブロックされています」と表示されたり、リンク先に飛べない場合、  
+リンクを右クリック->「新しいタブで開く」でリンクを開いてください。
+
+# 最新情報
+* 最新のAPN・セミナ情報やAzureRTOS関連情報は、[＜Renesas公式ページ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions)をご参照ください  
+* ブログ＆ニュースは、[＜コチラ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions#%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%EF%BC%86%E3%83%96%E3%83%AD%E3%82%B0)からチェックください
+
+# 目次
+1. [AWS FreeRTOS対応IoT機器開発向け評価キット](#aws-freertos対応iot機器開発向け評価キット)
+1. [チュートリアル](#チュートリアル)
+1. [トラブルシューティング](#トラブルシューティング)
+1. [FreeRTOS 関連外部リンク集](#freertos-関連外部リンク集)
+1. [リアルタイムOS解説動画](#リアルタイムos解説動画)
+1. [旧リポジトリ情報](#旧リポジトリ情報)
+
 # AWS FreeRTOS対応IoT機器開発向け評価キット  
 ※各デバイス毎に対応するFreeRTOSのバージョンは異なります。  
 　最新のRX向けFreeRTOSプログラムは、[Renesas GitHub](https://github.com/renesas/iot-reference-rx)に掲載されます。  
