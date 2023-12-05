@@ -3,8 +3,8 @@
 <summary>日本語ページ一覧</summary>
 
 # コンテンツ
-1. [RXファミリでIoT機器開発をはじめよう](#rxファミリでiot機器開発をはじめよう)
-1. [AWSデバイス認定取得済み評価ボード](#awsデバイス認定取得済み評価ボード)
+1. [Home](https://github.com/renesas/iot-reference-rx/wiki)
+1. [AWS FreeRTOS対応IoT機器開発向け評価キット](https://github.com/renesas/iot-reference-rx/wiki#aws-freertos%E5%AF%BE%E5%BF%9Ciot%E6%A9%9F%E5%99%A8%E9%96%8B%E7%99%BA%E5%90%91%E3%81%91%E8%A9%95%E4%BE%A1%E3%82%AD%E3%83%83%E3%83%88)
 # チュートリアル
 1. [[デバイスをAWS-IoTに登録する]]
 1. [[FreeRTOSプロジェクトの新規作成・インポート]]
