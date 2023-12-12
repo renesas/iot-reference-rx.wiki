@@ -14,13 +14,15 @@ Getting Start Guideやアプリケーションノート(APN)を使用し、す�
 | RX72N | [RX72N Envision Kit](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx72n-envision-kit-rx72n-envision-kit) | Supported(*) | - | - | [Link](https://devices.amazonaws.com/detail/a3G0h00000E1zpfEAB/RX72N-Envision-Kit) |  [Link](https://www.renesas.com/document/qsg/connecting-aws-cloud-freertos-getting-started-guide-renesas-rx72n-envision-kit-rev100) | <- |
 | RX671 | [Renesas Starter Kit+ for RX671](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx671-starter-kit-plus-renesas-starter-kit-rx671) | Supported(*) | - | - | [Link](https://devices.amazonaws.com/detail/a3G0h00000E20zqEAB/Renesas-Starter-Kit-for-RX671) |  [Link](https://www.renesas.com/document/qsg/getting-started-renesas-starter-kit-rx671) | <- |
 
-※別売りの[Wi-Fi Pmod拡張ボード](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/wi-fi-pmod-expansion-board-80211bgn-24g-wi-fi-pmod-expansion-board)が必要です
+※別売りの[Wi-Fi Pmod拡張ボード](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/wi-fi-pmod-expansion-board-80211bgn-24g-wi-fi-pmod-expansion-board)が必要です
 # Data visualization in the cloud
 RXファミリでは、デバイスで収集したセンサデータをAWSクラウドサービスに送信しグラフとして可視化するAPNをご用意しています。  
+- [CK-RX65N(Cellular / Ethernet)](https://www.renesas.com/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546)
+- [CK-RX65N(Wi-Fi)](https://www.renesas.com/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546)
 - [RX65N CloudKit(Wi-Fi)](https://github.com/renesas/iot-reference-rx/wiki/RX65N-Cloud-Kitでセンサデータを可視化する)
-- [RX72N EnvisionKit(Wi-Fi)](https://www.renesas.com/jp/ja/document/apn/rx72n-group-using-quick-connect-iot-send-sensor-information-amazon-web-services-rx72n-envision-kit?r=1471546)
-※別売り[Wi-Fi Pmod拡張ボード](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/wi-fi-pmod-expansion-board-80211bgn-24g-wi-fi-pmod-expansion-board)使用
-- [CK-RX65N(Cellular / Ethernet)](https://www.renesas.com/jp/ja/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546)
+- [RX72N EnvisionKit(Wi-Fi)](https://www.renesas.com/document/apn/rx72n-group-using-quick-connect-iot-send-sensor-information-amazon-web-services-rx72n-envision-kit?r=1471546)
+※別売り[Wi-Fi Pmod拡張ボード](https://www.renesas.com/products/microcontrollers-microprocessors/ra-cortex-m-mcus/wi-fi-pmod-expansion-board-80211bgn-24g-wi-fi-pmod-expansion-board)使用
+
 # Remote firmware update via OTA
 RXファミリでは、AWSクラウドサービスを利用した遠隔からのOTAファームウェアアップデートを実現するソリューションを提供しています。
 - [FW Updateの設計方針](https://www.renesas.com/jp/ja/document/apn/renesas-mcu-firmware-update-design-policy-rev100?r=1471546&r=1471546)  
