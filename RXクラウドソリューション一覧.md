@@ -28,8 +28,7 @@ RXファミリでは、AWSクラウドサービスを利用した遠隔からの
 - [FW Updateの設計方針](https://www.renesas.com/jp/ja/document/apn/renesas-mcu-firmware-update-design-policy-rev100?r=1471546&r=1471546)  
 ルネサスMCUにおけるファームウェアアップデートの設計方針を掲載したAPN。  
 FW Updateのセキュリティおよびメカニズム、ブートローダの実装などを理解いただけます。
-- [FW Update Fitモジュール v1.06](https://www.renesas.com/document/scd/rx-family-firmware-update-module-using-firmware-integration-technology-sample-code?r=1499716&r=1471546)
-- [FW Update Fitモジュール v2.01](https://www.renesas.com/document/scd/rx-family-firmware-update-module-using-firmware-integration-technology-application-notes-rev200)  
+- [FW Update Fitモジュール v1.06](https://www.renesas.com/document/scd/rx-family-firmware-update-module-using-firmware-integration-technology-sample-code?r=1499716&r=1471546) / [FW Update Fitモジュール v2.01](https://www.renesas.com/document/scd/rx-family-firmware-update-module-using-firmware-integration-technology-application-notes-rev200)  
 FW Updateの実装を支援するFitモジュール。  
 e² studioをご利用の場合、IDEから直接ダウンロードすることが可能です。
 - [AWS FreeRTOS OTAの実現方法](https://www.renesas.com/document/apn/rx-family-how-implement-freertos-ota-using-amazon-web-services-rx65n-rev102?r=1471546&r=1471546)  
