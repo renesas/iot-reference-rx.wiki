@@ -35,7 +35,7 @@ RX Family has solutions for OTA firmware updates remotely using the AWS cloud se
 This APN introduces the design principles of firmware update in Renesas MCUs.  
 It includes mechanisms for security features, bootloader implementation, and so on.  
 
-- [FW Update FIT* module](https://www.renesas.com/document/scd/rx-family-firmware-update-module-using-firmware-integration-technology-sample-code?r=1499716&r=1471546)  
+- [FW Update FIT* module v1.06](https://www.renesas.com/document/scd/rx-family-firmware-update-module-using-firmware-integration-technology-sample-code?r=1499716&r=1471546) / [FW Update FIT* module v2.01](https://www.renesas.com/document/scd/rx-family-firmware-update-module-using-firmware-integration-technology-application-notes-rev200)  
 This is a Fit module to assists in the implementation of firmware update.  
 If you are using e² studio, this Fit module can be downloaded directly from the IDE.  
 Note: [Firmware Integration Technology](https://www.renesas.com/software-tool/fit). Refer to the link for more detail.
