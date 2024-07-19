@@ -2,61 +2,73 @@
 [English](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)
 
 # はじめに
-RXファミリでは、AWS Partner Device認定を取得した評価ボードおよびFreeRTOSプロジェクトでお客様のIoT機器開発をサポートしております。  
-AWSクラウド接続やセンサデータの可視化、OTAなど各ソリューションについては下図を参照ください。  
+RXファミリでは、AWSデバイス認定を取得した評価キットおよびFree RTOSプロジェクトで、IoT機器開発をサポートいたします。  
+RXファミリが提供するAWSクラウドと連携した各種ソリューションは、以下の図を参照ください。  
+※青色のボックスをクリックすると、各リンク先に移動します。  
+
 ```mermaid
 flowchart TD
 classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
-    A[What will you learn?]
-    A -->|How to<br/>Connect AWS| F[In what way?]
-    A -->|How to<br/>visualize data| G(Check This Page):::blue
-    A -->|How to<br/>OTA| H[In what way?]
-    A -->|How to do<br/>provisioning for<br/>mass production| K(Application Note):::blue
-    H -->|Understand<br/>how it works|I(Check This Page):::blue
-    H -->|Automate and ease <br/>OTA|J[Using QE for OTA]:::blue
-    H -->|Need to learn OTA<br/>for 2nd devices|I(Check This Page):::blue
-    F -->|Set up<br/>Manually| B(Using the GettingStartGude):::blue
-    F -->|How to use<br/>AWS Trial Account| E[Application Note]:::blue
-    click B "https://github.com/renesas/iot-reference-rx/wiki/RXクラウドソリューション一覧#getting-start-gude"
-    click G "https://github.com/renesas/iot-reference-rx/wiki/RXクラウドソリューション一覧#data-visualization-in-the-cloud"
-    click I "https://github.com/renesas/iot-reference-rx/wiki/RXクラウドソリューション一覧#remote-firmware-update-via-ota"
-    click J "https://www.renesas.com/software-tool/qe-ota-development-assistance-cloud-technical-preview-edition"
-    click E "https://www.renesas.com/jp/ja/document/scd/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n?r=1471546"
-    click K "https://www.renesas.com/document/apn/rx-family-provisioning-procedure-iot-devices-rev100"
+    Start(Start to IoT development)
+    Start -->|Step1|CK
+subgraph CK[Trial connection to AWS Cloud]
+    KitPage[Learn about and purchase<br>the CK-RX65N<br> - Wi-Fi and Ethernet -]:::blue
+        click KitPage "https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ck-rx65n-cloud-kit-based-rx65n-mcu-group"
+    KitPage --> Step1[Trial connecting to AWS<br>with a dashboard demo for CK-RX65N]:::blue
+        click Step1 "https://www.renesas.com/document/qsg/aws-cloud-connectivity-ck-rx65n-v2-wi-fi-da16600-getting-started-guide"
+end
+    CK --> |Step2|FreeRTOS
+subgraph FreeRTOS[IoT device development]
+    GSG[Getting Start Guide]:::blue
+        click GSG "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+    GSG --- MQTT[MQTT]:::blue-.-Video_MQTT[Video]:::blue
+        click MQTT "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+        click Video_MQTT "https://www.renesas.com/show-video/nojs/1615866"
+    GSG --- OTA[OTA]:::blue-.-OTA_Video[Video]:::blue
+        click OTA "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+        click OTA_Video "https://www.renesas.com/show-video/nojs/25541551"
+    GSG --- Fleet[Fleet<br>Provisioning]:::blue-.-Fleet_Video[Video]:::blue
+        click Fleet "https://www.renesas.com/document/apn/rx-family-provisioning-procedure-iot-devices-rev100"
+        click Fleet_Video "https://www.renesas.com/show-video/nojs/25461716"
+    GSG --- TSIP[TLS with<br>TSIP]:::blue
+        click TSIP "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+end
+
+    FreeRTOS --- |Various solutions to support development|items
+
+subgraph items[Collateral]
+    direction RL
+    subgraph APN
+        2nd[2ndry Device<br>Update]:::blue
+            click 2nd "https://www.renesas.com/document/scd/rx65n-group-sample-code-ota-update-secondary-device-amazon-web-services-use-freertos-rev200"
+        FWUP[FW Update FIT]:::blue
+            click FWUP "https://www.renesas.com/document/apn/rx-family-firmware-update-module-using-firmware-integration-technology-application-notes"
+    end
+    subgraph Tool
+        QE[QE for OTA]:::blue
+            click QE "https://www.renesas.com/software-tool/qe-ota-development-assistance-cloud"
+    end
+    subgraph Wiki[This Wiki]
+        Tutorial
+        TroubleShooting
+        info[Useful Information]
+    end
+end
+
 ```
-※リンククリック時に「このコンテンツはブロックされています」と表示されたり、リンク先に飛べない場合、  
-リンクを右クリック->「新しいタブで開く」でリンクを開いてください。
 
 # 最新情報
-* 最新のAPN・セミナ情報やAzureRTOS関連情報は、[＜Renesas公式ページ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions)をご参照ください  
-* ブログ＆ニュースは、[＜コチラ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions#%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%EF%BC%86%E3%83%96%E3%83%AD%E3%82%B0)からチェックください
+  最新のAPN・セミナ情報は、[＜Renesas公式ページ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions)をご参照ください  
 
 # 目次
-1. [AWS FreeRTOS対応IoT機器開発向け評価キット](#aws-freertos対応iot機器開発向け評価キット)
 1. [チュートリアル](#チュートリアル)
 1. [トラブルシューティング](#トラブルシューティング)
 1. [FreeRTOS 関連外部リンク集](#freertos-関連外部リンク集)
 1. [リアルタイムOS解説動画](#リアルタイムos解説動画)
-1. [旧リポジトリ情報](#旧リポジトリ情報)
-
-# AWS FreeRTOS対応IoT機器開発向け評価キット  
-※各デバイス毎に対応するFreeRTOSのバージョンは異なります。  
-　最新のRX向けFreeRTOSプログラムは、[Renesas GitHub](https://github.com/renesas/iot-reference-rx)に掲載されます。  
-　上記にご利用のデバイス向けFreeRTOSが掲載されていない場合、[こちらの旧GitHubリポジトリ](https://github.com/renesas/amazon-freertos/releases)をご確認ください。
-
-| ボード名 | Wi-Fi | Ether | LTE CAT-M1 | AWS Partner Device Catalog | Getting Start Gude | IoT開発向けスタートアップAPN |
-| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| [CK-RX65N v1](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ck-rx65n-cloud-kit-based-rx65n-mcu-group) | - | 対応 | 対応 | [Link](https://devices.amazonaws.com/detail/a3G8a00000Et8xUEAR/Renesas-CK-RX65N) | [Link](https://www.renesas.com/document/qsg/rx65n-connecting-aws-cloud-freertos-getting-started-guide-ck-rx65n) | [Link](https://www.renesas.com/document/qsg/ck-rx65n-sim-activation-creating-trial-account-and-using-dashboard-getting-started-guide-ck-rx65n) |
-| [CK-RX65N v2](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ck-rx65n-cloud-kit-based-rx65n-mcu-group)（※1） | 対応 | 対応 | - | - | - | [Link](https://www.renesas.com/document/qsg/aws-cloud-connectivity-ck-rx65n-v2-wi-fi-da16600-getting-started-guide) |
-| [RX65N CloudKit](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx65n-cloud-kit-renesas-rx65n-cloud-kit) | 対応 | - | - | [Link](https://devices.amazonaws.com/detail/a3G0h000000P0lFEAS/RX65N-Cloud-Kit) |  [Link](https://www.renesas.com/document/qsg/connecting-aws-cloud-freertos-getting-started-guide-renesas-rx65n-cloud-kit-rev100) | <- |
-| [Renesas Starter Kit+ for RX65N-2MB](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx65n-2mb-starter-kit-plus-renesas-starter-kit-rx65n-2mb) | - | 対応 | - | [Link](https://devices.amazonaws.com/detail/a3G0L00000AAOkeUAH/Renesas-Starter-Kit-for-RX65N-2MB) |  [Link](https://www.renesas.com/document/qsg/connecting-aws-cloud-freertos-getting-started-guide-renesas-starter-kit-rx65n-2mb-rev100) | <- |
-| [RX72N Envision Kit](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx72n-envision-kit-rx72n-envision-kit) | 対応(※2) | - | - | [Link](https://devices.amazonaws.com/detail/a3G0h00000E1zpfEAB/RX72N-Envision-Kit) |  [Link](https://www.renesas.com/document/qsg/connecting-aws-cloud-freertos-getting-started-guide-renesas-rx72n-envision-kit-rev100) | <- |
-| [Renesas Starter Kit+ for RX671](https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/rx671-starter-kit-plus-renesas-starter-kit-rx671) | 対応(※2) | - | - | [Link](https://devices.amazonaws.com/detail/a3G0h00000E20zqEAB/Renesas-Starter-Kit-for-RX671) |  [Link](https://www.renesas.com/document/qsg/getting-started-renesas-starter-kit-rx671) | <- |
-
-※1：CK-RX65N v1、v2の仕様差分は[コチラ](https://github.com/renesas/iot-reference-rx/wiki/CK%E2%80%90RX65N_Specification)をご確認ください  
-※2：別売りの[Wi-Fi Pmod拡張ボード](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/ra-cortex-m-mcus/wi-fi-pmod-expansion-board-80211bgn-24g-wi-fi-pmod-expansion-board)が必要です
 
 # チュートリアル
+MQTT通信やOTA、Fleet Provisioning機能を搭載したデモプロジェクトに関する最新の使用方法は、[Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md)を参照ください。  
+AWSでの各種設定方法や、e² studioでの操作手順などの詳細を確認したい場合は、以下のチュートリアルも併せてご確認ください。  
 1. [デバイスをAWS-IoTに登録する](https://github.com/renesas/iot-reference-rx/wiki/デバイスをAWS-IoTに登録する)
 1. [FreeRTOSプロジェクトの入手](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート)  
  [FreeRTOSプロジェクトをインポートする(zip)](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート#freertosプロジェクトのインポート)  
@@ -65,7 +77,7 @@ classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
 1. [Amazon FreeRTOSを実行し、RXデバイスをAWS IoTに接続する](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプログラムを実行し、AWS-IoTに接続する)
 
 # トラブルシューティング
-* https://www.renesas.com/document/apn/troubleshooting-when-using-amazon-web-services
+[トラブルシューティング](https://github.com/renesas/iot-reference-rx/wiki/トラブルシューティング)ページをご確認ください。
 
 # FreeRTOS 関連外部リンク集
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
@@ -82,7 +94,3 @@ classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
 5. [RTOSチュートリアル（5/7）：システムコール その2](https://www.youtube.com/watch?v=G9IiFfhLxG4&t=10s)
 6. [RTOSチュートリアル（6/7）：構造と性能](https://www.youtube.com/watch?v=Xo4kfilMs_g)
 7. [RTOSチュートリアル（7/7）：マルチコアとRTOS](https://www.youtube.com/watch?v=DBa25wjrVoo)
-
-# 旧リポジトリ情報
-RX向けFreeRTOSプロジェクトv202107.00-rx-1.0.1以前の情報は、以下GitHubに掲載しています。  
-[Renesas amazon-freertos GitHub](https://github.com/renesas/amazon-freertos)
