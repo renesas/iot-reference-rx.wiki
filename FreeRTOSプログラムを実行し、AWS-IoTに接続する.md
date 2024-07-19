@@ -1,6 +1,7 @@
 # はじめに
 本項では、RXファミリ向けFreeRTOSプロジェクトでAWS IoT Coreに接続し、トピックをサブスクライブする方法を紹介します。  
 事前に以下の設定を行ってください。  
+また、RX向けFree RTOSプロジェクトの最新の利用方法は[Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md)を参照ください。  
 1. [デバイスをAWS-IoTに登録する](https://github.com/renesas/iot-reference-rx/wiki/デバイスをAWS-IoTに登録する)
 1. [FreeRTOSプロジェクトの入手](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート)  
  [FreeRTOSプロジェクトをインポートする(zip)](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート)  
