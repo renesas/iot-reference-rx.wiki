@@ -28,7 +28,7 @@ subgraph FreeRTOS[IoT device development]
         click OTA "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
         click OTA_Video "https://www.renesas.com/show-video/nojs/25541551"
     GSG --- Fleet[Fleet<br>Provisioning]:::blue-.-Fleet_Video[Video]:::blue
-        click Fleet "https://www.renesas.com/document/apn/rx-family-provisioning-procedure-iot-devices-rev100"
+        click Fleet "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
         click Fleet_Video "https://www.renesas.com/show-video/nojs/25461716"
     GSG --- TSIP[TLS with<br>TSIP]:::blue
         click TSIP "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
