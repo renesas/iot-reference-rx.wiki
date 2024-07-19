@@ -5,7 +5,8 @@ FreeRTOSプロジェクトは、e² studioのプロジェクト新規作成機�
 
 # e² studioでFreeRTOSプロジェクトの開発を行う方法
 以下いずれかの方法で、e² studioを使用したFreeRTOSプロジェクトの開発が可能です。  
-一からFreeRTOSプロジェクトでの開発をはじめる場合は、[新規作成機能を使用する方法](#freertosプロジェクトの新規作成)を推奨します。
+一からFreeRTOSプロジェクトでの開発をはじめる場合は、[新規作成機能を使用する方法](#freertosプロジェクトの新規作成)を推奨します。  
+AWS Partner Device認定済みプログラムをご使用の場合、[Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md)を参照ください。
 * [FreeRTOSプロジェクトの新規作成機能を使用する方法](#freertosプロジェクトの新規作成)
 	* e² studioで新規作成する＜推奨＞
 * [FreeRTOSプロジェクトをe² studioにインポートする方法](#freertosプロジェクトのインポート)
