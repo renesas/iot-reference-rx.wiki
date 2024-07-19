@@ -11,8 +11,6 @@
 1. [[FreeRTOSプロジェクトの新規作成・インポート]]
 1. [[FreeRTOSプロジェクトでAWS-IoT-Coreへの接続に必要な設定]]
 1. [[FreeRTOSプログラムを実行し、AWS-IoTに接続する]]
-## ソリューション一覧(OTA・センサデータ可視化)
-1. [[RXクラウドソリューション一覧]]
 ## Amazon FreeRTOS 関連外部リンク集
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
 1. [Amazon FreeRTOS の使用開始](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
@@ -37,15 +35,16 @@
 <summary>English Pages List</summary>
 
 # Contents
-1. [Getting Started with IoT Device Developments with the RX Family](#getting-started-with-iot-device-developments-with-the-rx-family)
-1. [Certified evaluation board by AWS](#certified-evaluation-board-by-aws)
-# Tutorial
+[Home](https://github.com/renesas/iot-reference-rx/wiki)
+
+## How to use FreeRTOS projects
+[Getting Start Guide](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)
+
+## Tutorial
 1. [[Register device to AWS IoT]]
 1. [[Creating and importing a FreeRTOS project]]
 1. [[Configure the FreeRTOS project to connect to AWS IoT Core]]
 1. [[Execute Amazon FreeRTOS project and connect RX devices to AWS IoT]]
-# Solutions List
-1. [[RX Cloud Solutions]]
 # FreeRTOS Related External Links(aws.com)
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
 1. [Amazon FreeRTOS Getting Started](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
