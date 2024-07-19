@@ -14,8 +14,7 @@ FreeRTOSプロジェクトは、e² studioのプロジェクト新規作成機�
 
 # FreeRTOSプロジェクトの新規作成
 e² studioでFreeRTOSプロジェクトを新規作成する方法は、以下動画をご確認ください。
-* [FreeRTOS IoTの入門編 - e2 studioでスマート・コンフィグレータを使用 - YouTube](https://www.youtube.com/watch?v=c2QE48GsvEY)  
-[![alt設定](http://img.youtube.com/vi/c2QE48GsvEY/0.jpg)](https://www.youtube.com/watch?v=c2QE48GsvEY)
+[![](http://img.youtube.com/vi/4iUDBdPCa1E/0.jpg)](https://youtu.be/4iUDBdPCa1E?si=OpE5lsHIzRhHDu8P&t=63) 
 
 # FreeRTOSプロジェクトのインポート
 以降の項目では、ダウンロードしたFreeRTOSプロジェクトをe² studioにインポートする手順を紹介します。  
@@ -87,7 +86,7 @@ AWSへの接続には、AWS IoT Coreへのモノの登録やFreeRTOSプログラ
 ご利用のサンプルプログラム・APNに合わせ各種設定を実施してください。  
   
 * サンプルプログラム・APNをご使用の場合、サンプルプログラム・APNのドキュメントをご確認ください
-* AWS Partner Device認定取得済みサンプルプログラムをご使用の場合、各ボード用GettingStartGudeをご確認ください
+* AWS Partner Device認定済みプログラムをご使用の場合、[Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md)を参照ください
 * GettingStartGudeやAPNのドキュメントは、開発当時の画面表示・設定方法を掲載しています  
 AWSコンソールの最新表示に対応した情報が必要な場合は、以下を併せて参照ください  
 [デバイスをAWS-IoTに登録する](https://github.com/renesas/iot-reference-rx/wiki/デバイスをAWS-IoTに登録する)
