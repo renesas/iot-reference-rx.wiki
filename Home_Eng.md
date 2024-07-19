@@ -70,6 +70,8 @@ If you would like to learn more about the various settings in AWS and operating 
 1. [Configure the FreeRTOS project to connect to AWS IoT Core](https://github.com/renesas/iot-reference-rx/wiki/Configure-the-FreeRTOS-project-to-connect-to-AWS-IoT-Core) 
 1. [Execute Amazon FreeRTOS project and connect RX devices to AWS IoT](https://github.com/renesas/iot-reference-rx/wiki/Execute-Amazon-FreeRTOS-project-and-connect-RX-devices-to-AWS-IoT)
 
+# TroubleShooting
+Please refer to the [TroubleShooting](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#troubleshooting).
 
 # FreeRTOS Related External Links(aws.com)
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
