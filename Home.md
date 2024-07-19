@@ -10,7 +10,7 @@ RXファミリが提供するAWSクラウドと連携した各種ソリューシ
 ```mermaid
 flowchart TD
 classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
-    Start(Start to IoT development)
+    Start(Development of IoT devices using RX)
     Start -->|Step1|CK
 subgraph CK[Trial connection to AWS Cloud]
     KitPage[Learn about and purchase<br>the CK-RX65N<br> - Wi-Fi and Ethernet -]:::blue
