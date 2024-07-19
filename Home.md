@@ -1,5 +1,5 @@
 # Welcome to the AWS IoT Reference for Renesas RX MCUs
-[English](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)  
+[English](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng) / [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)  
 1. [チュートリアル](#チュートリアル)
 1. [トラブルシューティング](#トラブルシューティング)
 
