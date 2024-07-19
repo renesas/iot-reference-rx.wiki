@@ -1,7 +1,8 @@
 # Introduction
 This section shows how to connect to AWS IoT Core and subscribe to topics in a FreeRTOS project for the RX family.  
 The precondition of this section:  
-The FreeRTOS project has been successfully built, including certification of things information registration with AWS.When you have not finished above preparation, please set up your environment referring the following link in advance.
+The FreeRTOS project has been successfully built, including certification of things information registration with AWS.When you have not finished above preparation, please set up your environment referring the following link in advance.  
+For the latest information on using Free RTOS projects for RX, please refer to the [Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md).  
   
 1. [Register device to AWS IoT](https://github.com/renesas/iot-reference-rx/wiki/Register-device-to-AWS-IoT)
 1. [Creating and importing a FreeRTOS project](https://github.com/renesas/iot-reference-rx/wiki/Creating-and-importing-a-FreeRTOS-project)  
