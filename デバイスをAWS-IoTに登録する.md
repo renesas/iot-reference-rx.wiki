@@ -1,5 +1,6 @@
 # はじめに
 本項では、AWS IoT Coreのコンソールからデバイスを新規登録する方法を示します。  
+AWS Partner Device認定済みプログラムをご使用の場合、[Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md)を参照ください。  
 
 # AWSアカウントを取得する
 * [AWSアカウントを取得する](https://aws.amazon.com/jp/?nc2=h_lg) -> 画面右上の「無料サインアップ」ボタンから。
