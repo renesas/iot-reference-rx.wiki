@@ -1,5 +1,6 @@
 # Introduction.
 This section shows how to register a new device from the AWS IoT Core console.  
+For the latest information on using Free RTOS projects for RX, please refer to the [Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md).  
 
 # Get an AWS account
 * [Get an AWS account](https://aws.amazon.com/free/?nc1=h_ls&all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all) -> Click on the "Create a Free Account" button.
