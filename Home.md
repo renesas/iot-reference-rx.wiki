@@ -1,10 +1,11 @@
 # Welcome to the AWS IoT Reference for Renesas RX MCUs
-[English](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)
+[English](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)/ [日本語(本ページ)](https://github.com/renesas/iot-reference-rx/wiki/Home)  
+1. [チュートリアル](#チュートリアル)
+1. [トラブルシューティング](#トラブルシューティング)
 
-# はじめに
+## はじめに
 RXファミリでは、AWSデバイス認定を取得した評価キットおよびFree RTOSプロジェクトで、IoT機器開発をサポートいたします。  
 RXファミリが提供するAWSクラウドと連携した各種ソリューションは、以下の図を参照ください。  
-※青色のボックスをクリックすると、各リンク先に移動します。  
 
 ```mermaid
 flowchart TD
@@ -57,16 +58,10 @@ end
 
 ```
 
-# 最新情報
+## 最新情報
   最新のAPN・セミナ情報は、[＜Renesas公式ページ＞](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/cloudsolutions)をご参照ください  
 
-# 目次
-1. [チュートリアル](#チュートリアル)
-1. [トラブルシューティング](#トラブルシューティング)
-1. [FreeRTOS 関連外部リンク集](#freertos-関連外部リンク集)
-1. [リアルタイムOS解説動画](#リアルタイムos解説動画)
-
-# チュートリアル
+## チュートリアル
 MQTT通信やOTA、Fleet Provisioning機能を搭載したデモプロジェクトに関する最新の使用方法は、[Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md)を参照ください。  
 AWSでの各種設定方法や、e² studioでの操作手順などの詳細を確認したい場合は、以下のチュートリアルも併せてご確認ください。  
 1. [デバイスをAWS-IoTに登録する](https://github.com/renesas/iot-reference-rx/wiki/デバイスをAWS-IoTに登録する)
@@ -76,17 +71,17 @@ AWSでの各種設定方法や、e² studioでの操作手順などの詳細を�
 1. [FreeRTOSプロジェクトでAWS IoT Coreへの接続に必要な設定を行う](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトでAWS-IoT-Coreへの接続に必要な設定) 
 1. [Amazon FreeRTOSを実行し、RXデバイスをAWS IoTに接続する](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプログラムを実行し、AWS-IoTに接続する)
 
-# トラブルシューティング
+## トラブルシューティング
 [トラブルシューティング](https://github.com/renesas/iot-reference-rx/wiki/トラブルシューティング)ページをご確認ください。
 
-# FreeRTOS 関連外部リンク集
+## FreeRTOS 関連外部リンク集
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
 1. [Amazon FreeRTOS の使用開始](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
 1. [Amazon FreeRTOS ドキュメント](https://docs.aws.amazon.com/freertos/)
 	1. [Amazon FreeRTOS ユーザーガイド](https://docs.aws.amazon.com/freertos/latest/userguide/index.html)
 	1. [Amazon FreeRTOS API リファレンス](https://docs.aws.amazon.com/freertos/latest/lib-ref/index.html)
 	1. [FreeRTOS カーネルの基礎](https://docs.aws.amazon.com/ja_jp/freertos/latest/userguide/dev-guide-freertos-kernel.html)
-# リアルタイムOS解説動画
+## リアルタイムOS解説動画
 1. [RTOSチュートリアル（1/7）：なぜRTOSは必要なのか](https://www.youtube.com/watch?v=1emOuolz4ZA)
 2. [RTOSチュートリアル（2/7）：タスク](https://www.youtube.com/watch?v=GIw7vFGxAb4)
 3. [RTOSチュートリアル（3/7）：ハンドラ](https://www.youtube.com/watch?v=FuYVv410cvo&t=788s)
