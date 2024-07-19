@@ -6,7 +6,8 @@ You can also import the sample programs posted on the Renesas Website, or a clon
 
 # How to develop a FreeRTOS project in e² studio
 You can develop a FreeRTOS project using e² studio in the following ways.
-When you want to start developing a FreeRTOS project from scratch, Renesas recommends to use [Create New Project Function](#Create a new FreeRTOS project).
+When you want to start developing a FreeRTOS project from scratch, Renesas recommends to use [Create New Project Function](#create-a-new-freertos-project).  
+For the latest information on using Free RTOS projects for RX, please refer to the [Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md).  
 * [Create a new FreeRTOS project](#create-a-new-freertos-project) [Recommended]
 	* Create a new project in e² studio 
 * [Importing a FreeRTOS project](#importing-a-freertos-project)
