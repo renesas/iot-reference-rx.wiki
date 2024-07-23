@@ -23,15 +23,15 @@ subgraph FreeRTOS[IoT device development]
     GSG[Getting Start Guide]:::blue
         click GSG "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
     GSG --- MQTT[MQTT]:::blue
-        click MQTT "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+        click MQTT "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-run-demos"
     GSG --- OTA[OTA]:::blue-.-OTA_Video[Video]:::blue
-        click OTA "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+        click OTA "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-3-run-pubsubmqtt-with-over-the-airota-update-sample-project"
         click OTA_Video "https://www.renesas.com/show-video/nojs/25541551"
     GSG --- Fleet[Fleet<br>Provisioning]:::blue-.-Fleet_Video[Video]:::blue
-        click Fleet "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+        click Fleet "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-2-run-pubsubmqtt-with-fleet-provisioning-sample-project"
         click Fleet_Video "https://www.renesas.com/show-video/nojs/25461716"
     GSG --- TSIP[TLS with<br>TSIP]:::blue
-        click TSIP "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
+        click TSIP "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-4-run-pubsubmqtt-with-over-the-airota-update-sample-project-tls-with-tsip"
 end
 
     FreeRTOS --- |Various solutions to support development|items
