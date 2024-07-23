@@ -22,9 +22,8 @@ end
 subgraph FreeRTOS[IoT device development]
     GSG[Getting Start Guide]:::blue
         click GSG "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
-    GSG --- MQTT[MQTT]:::blue-.-Video_MQTT[Video]:::blue
+    GSG --- MQTT[MQTT]:::blue
         click MQTT "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
-        click Video_MQTT "https://www.renesas.com/show-video/nojs/1615866"
     GSG --- OTA[OTA]:::blue-.-OTA_Video[Video]:::blue
         click OTA "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
         click OTA_Video "https://www.renesas.com/show-video/nojs/25541551"
