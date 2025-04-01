@@ -15,9 +15,23 @@ For the latest information on using Free RTOS projects for RX, please refer to t
 	* Unzipping sample program of APN zip file (hereafter sample project)
 
 # Create a new FreeRTOS project
-This video shown below shows how to create a new FreeRTOS project in e² studio.
-* [Getting started for FreeRTOS IoT using Smart Configurator in e2 studio - YouTube](https://www.youtube.com/watch?v=L6KjIfdMbAc&t=3s)  
-[![alt設定](http://img.youtube.com/vi/L6KjIfdMbAc/0.jpg)](https://www.youtube.com/watch?v=L6KjIfdMbAc&t=3s)
+1.	Create an Executable project for CC-RX or GCC for Renesas RX.
+2.	Select "FreeRTOS (with IoT libraries)" in the "RTOS" field to create a FreeRTOS project.<br>
+    ![EN-1-STEP2-SelectRTOS](https://github.com/user-attachments/assets/70159247-2166-4c81-be83-9056902150e6)
+
+    \*1: "FreeRTOS (with IoT libraries)(deprecated structure)" in the “RTOS” field is retained for compatibility. It is recommended to select "FreeRTOS (with IoT libraries)" for newly developed software.<br>
+    \*2: If nothing is displayed in the "RTOS version" field, click "Manage RTOS versions" to download the newest version. <br>
+    \*3: If a board that is not supported is selected in the "Target Board" field, the project cannot be created. If there is no "CK-RX65N-V2" in the board selection, click "Download additional boards..." to download the board description file.<br>
+    ![EN-2-STEP2-Note3-TargetBoard](https://github.com/user-attachments/assets/d5a41329-83a7-43fb-8b00-16d3dcfd48b4)<br>
+
+3.	Transition to the sample project selection dialog (in 202406-LTS-rx-1.0.1 below).<br>
+    For details on the sample projects, refer to the following documents:
+    - (Ethernet) Minimal sample project:
+    Performs TCP/IP communication using FreeRTOS Kernel and FreeRTOS-Plus-TCP.<br>
+    For use with RX Family MCUs other than RX65N, please refer to the [Porting Guide](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOS%E2%80%90Plus%E2%80%90TCP-Porting-Guide).<br>
+    - (Ethernet) PubSub/MQTT sample project:
+    Send PubSub message to the AWS IoT Core.<br>
+    ![EN-3-STEP3-SlectMinimalSampleProject](https://github.com/user-attachments/assets/859b754e-2bab-41cd-850b-851bd8498704)
 
 # Importing a FreeRTOS project
 The following sections show you how to import the downloaded FreeRTOS project into e² studio.  
