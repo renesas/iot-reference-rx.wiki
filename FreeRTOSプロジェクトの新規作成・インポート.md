@@ -14,8 +14,24 @@ RX向けFree RTOSプロジェクトの最新の利用方法は[Getting Start Gui
 	* サンプルプログラム・APNのzipファイルを解凍してインポート
 
 # FreeRTOSプロジェクトの新規作成
-e² studioでFreeRTOSプロジェクトを新規作成する方法は、以下動画をご確認ください。
-[![](http://img.youtube.com/vi/4iUDBdPCa1E/0.jpg)](https://youtu.be/4iUDBdPCa1E?si=OpE5lsHIzRhHDu8P&t=63) 
+1.	e² studioでCC-RXまたはGCC for Renesas RX用Executableプロジェクトを作成してください。<br>
+1.	「RTOS」欄で「FreeRTOS (with IoT libraries)」を選択してください。<br>
+    ![JP-1-STEP2-SelectRTOS](https://github.com/user-attachments/assets/185162d0-144d-4b58-8748-610d9efb0670)
+
+    ※1：「RTOS」欄の「FreeRTOS (with IoT libraries)(deprecated structure)」は互換性のために残してあります。新規開発の場合は「FreeRTOS (with IoT libraries)」を選択することを推奨します。<br>
+    ※2：「RTOS version」欄に何も表示されていない場合、「Manage RTOS versions」を選択して最新バージョンをダウンロードしてください。 <br>
+    ※3：「Target Board」欄で対応していないボードを選択するとプロジェクト作成できません。「Target Board」欄の選択肢に"CK-RX65N-V2"がない場合は「Download additional boards...」をクリックしてボード定義ファイルダウンロードしてください。<br>
+    ![JP-2-STEP2-Note3-TargetBoard](https://github.com/user-attachments/assets/7c2a3773-9971-4947-af76-76d2027970e9)
+
+
+1.	サンプルプロジェクトの選択画面に遷移します(下記の例は 202406-LTS-rx-1.0.1)。<br>
+サンプルプロジェクトの詳細はそれぞれ以下のドキュメントを参照してください。<br>
+    - (Ethernet) Minimal sample project:<br>
+    FreeRTOS KernelとFreeRTOS-Plus-TCPを使用したTCP/IP通信を行います。<br>
+    RX65N以外のRXファミリマイコンでご利用の場合は、[ポーティングガイド（英語）](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOS%E2%80%90Plus%E2%80%90TCP-Porting-Guide)をご確認ください。<br>
+    - (Ethernet) PubSub/MQTT sample project:<br>
+    AWS IoT Core に対してPubSubメッセージを送信します。<br>
+    ![JP-3-STEP3-SlectMinimalSampleProject](https://github.com/user-attachments/assets/765c95b2-24b9-42f4-8a5e-179d0ebf617b)
 
 # FreeRTOSプロジェクトのインポート
 以降の項目では、ダウンロードしたFreeRTOSプロジェクトをe² studioにインポートする手順を紹介します。  
