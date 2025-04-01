@@ -20,24 +20,38 @@ subgraph CK[Trial connection to AWS Cloud]
 end
     CK --> |Step2|FreeRTOS
 subgraph FreeRTOS[IoT device development]
+subgraph iotref[ ]
+style iotref fill-opacity:0, stroke-opacity:0;
     GSG[Getting Start Guide]:::blue
         click GSG "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
-    GSG --- MQTT[MQTT]:::blue
+end
+subgraph with[Demo projects that connected to AWS cloud using AWS libraries]
+    GSG --- MQTT[MQTT]:::blue-.-MQTT_Video[Video]:::blue
         click MQTT "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-run-demos"
+        click MQTT_Video "https://www.renesas.com/ajax/show-video/25570839"
     GSG --- OTA[OTA]:::blue-.-OTA_Video[Video]:::blue
         click OTA "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-3-run-pubsubmqtt-with-over-the-airota-update-sample-project"
-        click OTA_Video "https://www.renesas.com/show-video/nojs/25541551"
+        click OTA_Video "https://www.renesas.com/video/freertos-ota-tutorial-ck-rx65n-13-cloud-operation"
     GSG --- Fleet[Fleet<br>Provisioning]:::blue-.-Fleet_Video[Video]:::blue
         click Fleet "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-2-run-pubsubmqtt-with-fleet-provisioning-sample-project"
-        click Fleet_Video "https://www.renesas.com/show-video/nojs/25461716"
-    GSG --- TSIP[TLS with<br>TSIP]:::blue
+        click Fleet_Video "https://www.renesas.com/video/freertos-fleet-provisioning-tutorial-ck-rx65n-12-iot-devices-cloud-operation"
+    GSG --- TSIP[TLS with<br>TSIP]:::blue-.-TSIP_Video[Video]:::blue
         click TSIP "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-4-run-pubsubmqtt-with-over-the-airota-update-sample-project-tls-with-tsip"
+        click TSIP_Video "https://www.renesas.com/ajax/show-video/25566619"
 end
 
+subgraph minimalproject[Demo project that does not include AWS libraries]
+direction TB
+style Comment fill-opacity:0, stroke-opacity:0;
+    GSG --- minimal[Free RTOS TCP minimal]:::blue
+    click minimal "https://github.com/renesas/iot-reference-rx/blob/main/Configuration/samples/minimal_tcp/README.md"
+    Comment[Provides basic TCP/IP<br>functionaly using<br>Free RTOS Kernel<br>and FreeRTOS-Plus-TCP]
+end
+end
     FreeRTOS --- |Various solutions to support development|items
 
 subgraph items[Collateral]
-    direction RL
+direction RL
     subgraph APN
         2nd[2ndry Device<br>Update]:::blue
             click 2nd "https://www.renesas.com/document/scd/rx65n-group-sample-code-ota-update-secondary-device-amazon-web-services-use-freertos-rev200"
@@ -54,7 +68,6 @@ subgraph items[Collateral]
         info[Useful Information]
     end
 end
-
 ```
 
 ## 最新情報
