@@ -26,6 +26,8 @@ style iotref fill-opacity:0, stroke-opacity:0;
         click GSG "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
 end
 subgraph with[Demo projects that connected to AWS cloud using AWS libraries]
+subgraph dummy[ ]
+style dummy fill-opacity:0, stroke-opacity:0;
     GSG --- MQTT[MQTT]:::blue-.-MQTT_Video[Video]:::blue
         click MQTT "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-run-demos"
         click MQTT_Video "https://www.renesas.com/ajax/show-video/25570839"
@@ -38,6 +40,7 @@ subgraph with[Demo projects that connected to AWS cloud using AWS libraries]
     GSG --- TSIP[TLS with<br>TSIP]:::blue-.-TSIP_Video[Video]:::blue
         click TSIP "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-4-run-pubsubmqtt-with-over-the-airota-update-sample-project-tls-with-tsip"
         click TSIP_Video "https://www.renesas.com/ajax/show-video/25566619"
+end
 end
 
 subgraph minimalproject[Demo project that does not include AWS libraries]
