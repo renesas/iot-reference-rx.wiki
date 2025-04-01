@@ -7,16 +7,18 @@
 ## FreeRTOSプロジェクトの使用方法
 [Getting Start Guide](https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md)
 ## チュートリアル
-1. [[デバイスをAWS-IoTに登録する]]
-1. [[FreeRTOSプロジェクトの新規作成・インポート]]
-1. [[FreeRTOSプロジェクトでAWS-IoT-Coreへの接続に必要な設定]]
-1. [[FreeRTOSプログラムを実行し、AWS-IoTに接続する]]
+1. [デバイスをAWS-IoTに登録する](https://github.com/renesas/iot-reference-rx/wiki/デバイスをAWS-IoTに登録する)
+1. [FreeRTOSプロジェクトの入手](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート)  
+ [FreeRTOSプロジェクトをインポートする(zip)](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート#freertosプロジェクトのインポート)  
+ [FreeRTOSプロジェクトをe2studioで新規作成する](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトの新規作成・インポート#freertosプロジェクトの新規作成) 
+1. [FreeRTOSプロジェクトでAWS IoT Coreへの接続に必要な設定を行う](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプロジェクトでAWS-IoT-Coreへの接続に必要な設定) 
+1. [Amazon FreeRTOSを実行し、RXデバイスをAWS IoTに接続する](https://github.com/renesas/iot-reference-rx/wiki/FreeRTOSプログラムを実行し、AWS-IoTに接続する)
 ## Amazon FreeRTOS 関連外部リンク集
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
 1. [Amazon FreeRTOS の使用開始](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
 1. [Amazon FreeRTOS ドキュメント](https://docs.aws.amazon.com/freertos/)
 	1. [Amazon FreeRTOS ユーザーガイド](https://docs.aws.amazon.com/freertos/latest/userguide/index.html)
-	1. [Amazon FreeRTOS API リファレンス](https://docs.aws.amazon.com/freertos/latest/lib-ref/index.html)a
+	1. [Amazon FreeRTOS API リファレンス](https://docs.aws.amazon.com/freertos/latest/lib-ref/index.html)
 	1. [FreeRTOS カーネルリファレンスマニュアル](https://docs.aws.amazon.com/freertos-kernel/latest/ref/welcome.html)
 	1. [FreeRTOS カーネル開発者ガイド](https://docs.aws.amazon.com/freertos-kernel/latest/dg/about.html)
 ## リアルタイムOS解説動画
@@ -41,10 +43,12 @@
 [Getting Start Guide](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng)
 
 ## Tutorial
-1. [[Register device to AWS IoT]]
-1. [[Creating and importing a FreeRTOS project]]
-1. [[Configure the FreeRTOS project to connect to AWS IoT Core]]
-1. [[Execute Amazon FreeRTOS project and connect RX devices to AWS IoT]]
+1. [Register device to AWS IoT](https://github.com/renesas/iot-reference-rx/wiki/Register-device-to-AWS-IoT)
+1. [Creating and importing a FreeRTOS project](https://github.com/renesas/iot-reference-rx/wiki/Creating-and-importing-a-FreeRTOS-project)  
+ [Importing a FreeRTOS project(zip)](https://github.com/renesas/iot-reference-rx/wiki/Creating-and-importing-a-FreeRTOS-project#importing-a-freertos-project)  
+ [Create a new FreeRTOS project](https://github.com/renesas/iot-reference-rx/wiki/Creating-and-importing-a-FreeRTOS-project#create-a-new-freertos-project) 
+1. [Configure the FreeRTOS project to connect to AWS IoT Core](https://github.com/renesas/iot-reference-rx/wiki/Configure-the-FreeRTOS-project-to-connect-to-AWS-IoT-Core) 
+1. [Execute Amazon FreeRTOS project and connect RX devices to AWS IoT](https://github.com/renesas/iot-reference-rx/wiki/Execute-Amazon-FreeRTOS-project-and-connect-RX-devices-to-AWS-IoT)
 # FreeRTOS Related External Links(aws.com)
 1. [Amazon FreeRTOS](https://aws.amazon.com/freertos/)
 1. [Amazon FreeRTOS Getting Started](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
