@@ -47,7 +47,7 @@ subgraph minimalproject[Demo project that does not include AWS libraries]
 direction TB
 style Comment fill-opacity:0, stroke-opacity:0;
     GSG --- minimal[Free RTOS TCP minimal]:::blue
-    click minimal "https://github.com/renesas/iot-reference-rx/blob/main/Configuration/samples/minimal_tcp/README.md"
+    click minimal "https://github.com/renesas/iot-reference-rx/blob/accf243603b068bf6e8d88be76c433f8b9125da5/Configuration/samples/minimal_tcp/README.md"
     Comment[Provides basic TCP/IP<br>functionaly using<br>Free RTOS Kernel<br>and FreeRTOS-Plus-TCP]
 end
 end
