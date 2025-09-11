@@ -8,11 +8,12 @@ RXファミリでは、AWSデバイス認定を取得した評価キットおよ
 RXファミリが提供するAWSクラウドと連携した各種ソリューションは、以下の図を参照ください。  
 
 ```mermaid
-flowchart TD
+flowchart TB
 classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
     Start(Development of IoT devices using RX)
     Start -->|Step1|CK
-subgraph CK[Trial connection to AWS Cloud]
+subgraph CK[Trial connection to AWS]
+direction TB
     KitPage[Learn about and purchase<br>the CK-RX65N<br> - Wi-Fi and Ethernet -]:::blue
         click KitPage "https://www.renesas.com/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus/ck-rx65n-cloud-kit-based-rx65n-mcu-group"
     KitPage --> Step1[Trial connecting to AWS<br>with a dashboard demo for CK-RX65N]:::blue
@@ -20,12 +21,15 @@ subgraph CK[Trial connection to AWS Cloud]
 end
     CK --> |Step2|FreeRTOS
 subgraph FreeRTOS[IoT device development]
+direction TB
 subgraph iotref[ ]
+direction TB
 style iotref fill-opacity:0, stroke-opacity:0;
     GSG[Getting Start Guide]:::blue
         click GSG "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
 end
 subgraph with[Demo projects that connected to AWS cloud using AWS libraries]
+direction TB
 subgraph dummy[ ]
 style dummy fill-opacity:0, stroke-opacity:0;
     GSG --- MQTT[MQTT]:::blue-.-MQTT_Video[Video]:::blue
