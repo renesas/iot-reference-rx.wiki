@@ -1,3 +1,12 @@
+# What is FreeRTOS-Plus-TCP minimal sample project?
+Provides basic TCP/IP functionality using FreeRTOS Kernel and FreeRTOS-Plus-TCP
+  - Acquisition of IP address by DHCP
+  - IP address search of URLs by DNS
+  - Send ping to the specified IP Address
+
+For the latest support information, please refer to [README](https://github.com/renesas/iot-reference-rx?tab=readme-ov-file#list-of-demos-supported-by-each-release-tag).
+
+# Guide to porting FreeRTOS-Plus-TCP minimal sample to other device
 How to create FreeRTOS-Plus-TCP minimal sample project on the other MCUs other than RX65N
 
 1.	Create **Minimal sample project** specifying CK-RX65N-V2 as **Target Board**.
