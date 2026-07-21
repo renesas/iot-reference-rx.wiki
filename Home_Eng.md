@@ -8,6 +8,7 @@ Please refer to the figure below for the various solutions offered by the RX Fam
 
 
 ```mermaid
+
 flowchart TB
 classDef blue fill:#06418c,stroke:#fff,stroke-width:2px,color:#fff
     Start(Development of IoT devices using RX)
@@ -28,20 +29,21 @@ style iotref fill-opacity:0, stroke-opacity:0;
     GSG[Getting Start Guide]:::blue
         click GSG "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md"
 end
-subgraph with[Demo projects that connected to AWS cloud using AWS libraries]
+
+subgraph DemoProjects[Demo projects that connected to AWS cloud using AWS libraries]
 direction TB
 subgraph dummy[ ]
 style dummy fill-opacity:0, stroke-opacity:0;
     GSG --- MQTT[MQTT]:::blue-.-MQTT_Video[Video]:::blue
         click MQTT "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-run-demos"
         click MQTT_Video "https://www.renesas.com/ajax/show-video/25570839"
-    GSG --- OTA[OTA]:::blue-.-OTA_Video[Video]:::blue
+    OTA[OTA]:::blue-.-OTA_Video[Video]:::blue
         click OTA "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-3-run-pubsubmqtt-with-over-the-airota-update-sample-project"
         click OTA_Video "https://www.renesas.com/video/freertos-ota-tutorial-ck-rx65n-13-cloud-operation"
-    GSG --- Fleet[Fleet<br>Provisioning]:::blue-.-Fleet_Video[Video]:::blue
+    Fleet[Fleet<br>Provisioning]:::blue-.-Fleet_Video[Video]:::blue
         click Fleet "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-2-run-pubsubmqtt-with-fleet-provisioning-sample-project"
         click Fleet_Video "https://www.renesas.com/video/freertos-fleet-provisioning-tutorial-ck-rx65n-12-iot-devices-cloud-operation"
-    GSG --- TSIP[TLS with<br>TSIP]:::blue-.-TSIP_Video[Video]:::blue
+    TSIP[TLS with<br>TSIP]:::blue-.-TSIP_Video[Video]:::blue
         click TSIP "https://github.com/renesas/iot-reference-rx/blob/main/Getting_Started_Guide.md#step-4-4-run-pubsubmqtt-with-over-the-airota-update-sample-project-tls-with-tsip"
         click TSIP_Video "https://www.renesas.com/ajax/show-video/25566619"
 end
