@@ -15,7 +15,7 @@ Please refer to the following FAQ.<br/>
 <summary>Availability of support for FreeRTOS and AzureRTOS</summary>
 
 Please refer to the following FAQ.<br/>
-[https://en-support.renesas.com/knowledgeBase/21246450](https://en-support.renesas.com/knowledgeBase/21246450)
+[Availability of support for FreeRTOS and AzureRTOS](https://en-support.renesas.com/knowledgeBase/21246450)
 
 </details>
 
